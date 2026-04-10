@@ -1,0 +1,9 @@
+ Open http://127.0.0.1:5000/
+2. Add Process P1: Arrival 0, Burst 10, Priority 10
+3. Add Process P2: Arrival 1, Burst 5, Priority 2
+4. Add Process P3: Arrival 2, Burst 5, Priority 20
+5. Click 'Start Simulation'
+6. Observe the Gantt chart and current priority updates in the table.
+7. Verify that P2 (higher priority) preempts P1.
+8. Verify that P3's priority decreases as it waits.
+9. Return a summary of the observation.
