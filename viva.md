@@ -1,6 +1,6 @@
 # 🎓 Viva Preparation Guide: Aging-Based Priority Scheduling
 
-This guide contains frequently asked questions (FAQs) and key concepts for your OS project viva.
+This guide contains frequently asked questions (FAQs) and key concepts for OS project viva.
 
 ---
 
